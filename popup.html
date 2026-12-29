@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Gate Skipper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Gate Skipper</h1>
+    <p id="host">No page open</p>
+  </header>
+  <main>
+    <label class="row">Unlock walls automatically <input id="always" type="checkbox"></label>
+    <button id="auto" class="primary" type="button">Unlock this page</button>
+    <div class="tools">
+      <button id="find" type="button">
+        Find links
+      </button>
+      <button id="unlock" type="button">
+        Remove overlay
+      </button>
+    </div>
+    <p id="status" role="status"></p>
+    <ol id="links"></ol>
+  </main>
+  <script src="unlock.js"></script>
+  <script src="links.js"></script>
+  <script src="autopilot.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
