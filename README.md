@@ -4,6 +4,15 @@ A browser extension that skips "follow, like and repost to unlock" walls.
 
 ![Gate Skipper unlocking a follow wall with one click](demo.gif)
 
+## Made by the team behind Orlon Code
+
+[**Orlon Code**](https://orlon.org) is an AI coding app for Windows, Linux, Android and your browser.
+Say what you want to build and watch it run beside the chat. Free to start.
+
+- Website: [orlon.org](https://orlon.org)
+- Try it in the browser: [code.orlon.org](https://code.orlon.org)
+- Discord: [discord.gg/bqxTeepcnz](https://discord.gg/bqxTeepcnz)
+
 ## What it does
 
 - **Automatic**: when a page looks like a follow-to-unlock wall, it unlocks it by itself
