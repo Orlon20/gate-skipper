@@ -17,6 +17,8 @@
     const follow = all('a[href*="/intent/follow"], a[href*="/intent/retweet"]').some(shown);
     if (!box && !follow) return false;
     const words = roots.map((root) => (root.body ?? root).innerText ?? [...root.children].map((c) => c.innerText ?? "").join(" ")).join(" ");
+    // Never enter a giveaway on someone's behalf.
+    if (/\b(give-? ?aways?|sweepstakes?|raffle|prize draw|winners? (is|will|are)|win \$ ?\d|\$[\d,]+ (prize|giveaway))\b/i.test(document.title + " " + words)) return false;
     return /unlock|to continue|to access|paste .{0,20}link/i.test(words);
   };
 

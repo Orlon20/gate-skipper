@@ -24,6 +24,11 @@ async function autopilot() {
     return { refused: "This page asks for a password, so autopilot stays off" };
   }
 
+  // Entering a draw without doing what it asks would be cheating the other entrants.
+  const GIVEAWAY = /\b(give-? ?aways?|sweepstakes?|raffle|prize draw|winners? (is|will|are)|win \$ ?\d|\$[\d,]+ (prize|giveaway))\b/i;
+  const wording = [document.title, ...roots().map((root) => (root.body ?? root).textContent)].join(" ");
+  if (GIVEAWAY.test(wording)) return { refused: "This looks like a giveaway, so autopilot stays off" };
+
   const real = { now: Date.now, timeout: window.setTimeout, interval: window.setInterval, open: window.open };
   const sleep = (ms) => new Promise((done) => real.timeout.call(window, done, ms));
   let skew = 0;

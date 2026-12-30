@@ -38,6 +38,9 @@ The package is not signed, so Firefox removes it on restart. Firefox has not bee
 
 ## Limits
 
+Autopilot and automatic mode stay off on pages that look like giveaways, raffles or prize draws.
+The check goes by wording, so it can miss one.
+
 No extension can bypass every wall. If a server checks what you did before it sends the link,
 or the page scrambles it, this will not get it.
 

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Gate Skipper",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Skips follow-to-unlock walls that only run in your browser.",
   "permissions": [
     "activeTab",
